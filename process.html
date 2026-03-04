@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Process | C M Architerio Bengaluru</title>
+    <meta name="description"
+        content="Discover our meticulous step-by-step process for delivering luxury interior design and turnkey execution in Bengaluru.">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header {
+            padding: 180px 0 100px;
+            text-align: center;
+            background-color: var(--bg-secondary);
+        }
+
+        .page-header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .process-section {
+            padding: 100px 0;
+        }
+
+        .process-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .process-step {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        /* The Connecting Line */
+        .process-step::before {
+            content: '';
+            position: absolute;
+            left: 23px;
+            top: 50px;
+            bottom: -90px;
+            width: 1px;
+            background-color: rgba(212, 175, 55, 0.3);
+            /* gold slightly transparent */
+        }
+
+        .process-step:last-child::before {
+            display: none;
+        }
+
+        .step-number {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            color: var(--accent-gold);
+            line-height: 1;
+            flex-shrink: 0;
+            width: 50px;
+            background-color: var(--bg-primary);
+            /* to hide line behind number */
+            position: relative;
+            z-index: 2;
+        }
+
+        .step-content {
+            background-color: var(--bg-secondary);
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .step-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .step-content p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 768px) {
+            .page-header {
+                padding: 140px 0 80px;
+            }
+
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .process-step {
+                gap: 30px;
+                flex-direction: column;
+            }
+
+            .process-step::before {
+                left: 40px;
+                top: 50px;
+                bottom: -50px;
+            }
+
+            .step-number {
+                padding-left: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">C M ARCHITERIO</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="process.html" class="gold-text">Process</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="menu-btn">&#9776;</button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="process.html" class="gold-text">Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <section class="page-header reveal">
+            <div class="container">
+                <span class="eyebrow delay-1">How We Work</span>
+                <h1 class="delay-2">The Journey to Your Dream Space.</h1>
+                <p class="hero-subtitle delay-3">A transparent, meticulous five-step process ensuring flawless
+                    execution.</p>
+            </div>
+        </section>
+
+        <section class="process-section">
+            <div class="container">
+                <div class="process-list">
+
+                    <div class="process-step reveal">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>Consultation & Discovery</h3>
+                            <p>We begin by thoroughly understanding your vision, lifestyle requirements, and the
+                                architectural context of the space. This is where we align our creative sensibilities
+                                with your practical needs, resulting in a cohesive design brief.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal delay-1">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>Concept & Spatial Planning</h3>
+                            <p>Our team develops detailed mood boards, material palettes, and optimized floor plans. We
+                                aim to maximize natural light, improve spatial flow, and establish the distinct
+                                aesthetic narrative of your project.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal delay-1">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>Detailed Design & 3D Visualization</h3>
+                            <p>We bring the concept to life through highly realistic 3D renders. This phase also
+                                includes exhaustive technical drawings—from electrical layouts to custom millwork
+                                details—and the final selection of premium finishes.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal delay-1">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3>Flawless Execution</h3>
+                            <p>Our dedicated project managers take over, seamlessly coordinating civil modifications,
+                                MEP services, and bespoke furniture manufacturing. We conduct rigorous quality checks at
+                                every milestone to ensure the reality matches the render.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal delay-1">
+                        <div class="step-number">05</div>
+                        <div class="step-content">
+                            <h3>Handover & Styling</h3>
+                            <p>The final reveal. We meticulously style the space down to the last decorative object,
+                                ensuring everything is perfectly in place before handing you the keys to your new
+                                sanctuary.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-5 reveal">
+                    <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid reveal">
+            <!-- Reuse Footer content -->
+            <div class="footer-col">
+                <h4>C M ARCHITERIO</h4>
+                <p>A premium interior design studio transforming spaces into timeless luxury experiences in Bengaluru.
+                </p>
+                <div style="margin-top: 20px;">
+                    <a href="https://www.instagram.com/c_m_architerio/" target="_blank" class="gold-text">Instagram
+                        ↗</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <a href="about.html">About Studio</a>
+                <a href="services.html">Our Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <a href="services.html">Residential Interiors</a>
+                <a href="services.html">Luxury Villas</a>
+                <a href="services.html">Commercial Spaces</a>
+                <a href="services.html">Turnkey Execution</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>Bengaluru, India</p>
+                <p>+91 (XXX) XXX-XXXX</p>
+                <p>info@cmarchiterio.com</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2024 C M Architerio. All Rights Reserved. Designed for Luxury.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | C M Architerio Bengaluru</title>
+    <meta name="description"
+        content="Premium interior design services offering turnkey solutions, villa interiors, and commercial spaces in Bengaluru.">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header {
+            padding: 180px 0 100px;
+            text-align: center;
+            background-color: var(--bg-secondary);
+        }
+
+        .page-header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .service-detail {
+            padding: 120px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .service-detail:nth-child(even) {
+            background-color: var(--bg-secondary);
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        @media (min-width: 993px) {
+
+            /* Alternate layout for desktop */
+            .service-detail:nth-child(even) .grid-2 {
+                direction: rtl;
+            }
+
+            .service-detail:nth-child(even) .content-block {
+                direction: ltr;
+            }
+        }
+
+        .content-block h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--accent-gold);
+        }
+
+        .content-block p {
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .content-block ul {
+            margin-bottom: 30px;
+        }
+
+        .content-block li {
+            color: var(--text-primary);
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .content-block li::before {
+            content: '•';
+            color: var(--accent-gold);
+            position: absolute;
+            left: 0;
+        }
+
+        @media (max-width: 992px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-header {
+                padding: 140px 0 80px;
+            }
+
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .content-block h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">C M ARCHITERIO</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html" class="gold-text">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="process.html">Process</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="menu-btn">&#9776;</button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html" class="gold-text">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <section class="page-header reveal">
+            <div class="container">
+                <span class="eyebrow delay-1">Our Expertise</span>
+                <h1 class="delay-2">Tailored Solutions for Extraordinary Spaces.</h1>
+                <p class="hero-subtitle delay-3">From concept to turnkey handover, we redefine your living experience.
+                </p>
+            </div>
+        </section>
+
+        <!-- Service 1 -->
+        <section class="service-detail">
+            <div class="container grid-2">
+                <div class="image-block reveal">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=1000&auto=format&fit=crop"
+                        alt="Residential Interior Design Bengaluru">
+                </div>
+                <div class="content-block reveal delay-1">
+                    <h2>01. Residential Interiors</h2>
+                    <p>Transforming premium apartments and penthouses into bespoke homes that perfectly balance
+                        sophisticated design with everyday functionality.</p>
+                    <ul>
+                        <li>Space planning & layout optimization</li>
+                        <li>Custom furniture and upholstery</li>
+                        <li>Mood lighting & smart home integration</li>
+                        <li>Premium material selection</li>
+                    </ul>
+                    <a href="contact.html" class="link-arrow">Inquire Service &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 2 -->
+        <section class="service-detail">
+            <div class="container grid-2">
+                <div class="image-block reveal">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1000&auto=format&fit=crop"
+                        alt="Luxury Villa Interior Design">
+                </div>
+                <div class="content-block reveal delay-1">
+                    <h2>02. Luxury Villas</h2>
+                    <p>Expansive, cohesive design strategies customized for multi-level homes. We emphasize
+                        architectural grandeur, natural light enhancement, and flawless material transitions.</p>
+                    <ul>
+                        <li>Façade enhancement & exterior pacing</li>
+                        <li>Grand entrance & double-height styling</li>
+                        <li>Bespoke master suites and private spas</li>
+                        <li>Landscape integration</li>
+                    </ul>
+                    <a href="contact.html" class="link-arrow">Inquire Service &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 3 -->
+        <section class="service-detail">
+            <div class="container grid-2">
+                <div class="image-block reveal">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1000&auto=format&fit=crop"
+                        alt="Commercial Interior Design">
+                </div>
+                <div class="content-block reveal delay-1">
+                    <h2>03. Commercial Spaces</h2>
+                    <p>Designing inspiring, sophisticated workspaces, retail environments, and hospitality venues that
+                        elevate your brand identity and foster productivity.</p>
+                    <ul>
+                        <li>Brand-centric spatial design</li>
+                        <li>Ergonomic office layouts</li>
+                        <li>Retail store sensory experiences</li>
+                        <li>Acoustic & lighting engineering</li>
+                    </ul>
+                    <a href="contact.html" class="link-arrow">Inquire Service &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 4 -->
+        <section class="service-detail">
+            <div class="container grid-2">
+                <div class="image-block reveal">
+                    <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?q=80&w=1000&auto=format&fit=crop"
+                        alt="Turnkey Interior Solutions">
+                </div>
+                <div class="content-block reveal delay-1">
+                    <h2>04. Turnkey Execution</h2>
+                    <p>A seamless, zero-stress experience. As your single point of contact, we handle everything from
+                        civil changes and MEP to bespoke furniture sourcing and the final artistic decor layer.</p>
+                    <ul>
+                        <li>End-to-end project management</li>
+                        <li>Civil, electrical & plumbing coordination</li>
+                        <li>Quality control & material procurement</li>
+                        <li>On-time handover guarantee</li>
+                    </ul>
+                    <a href="contact.html" class="link-arrow">Inquire Service &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid reveal">
+            <!-- (Footer Content kept same as index.html) -->
+            <div class="footer-col">
+                <h4>C M ARCHITERIO</h4>
+                <p>A premium interior design studio transforming spaces into timeless luxury experiences in Bengaluru.
+                </p>
+                <div style="margin-top: 20px;">
+                    <a href="https://www.instagram.com/c_m_architerio/" target="_blank" class="gold-text">Instagram
+                        ↗</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <a href="about.html">About Studio</a>
+                <a href="services.html">Our Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <a href="services.html">Residential Interiors</a>
+                <a href="services.html">Luxury Villas</a>
+                <a href="services.html">Commercial Spaces</a>
+                <a href="services.html">Turnkey Execution</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>Bengaluru, India</p>
+                <p>+91 (XXX) XXX-XXXX</p>
+                <p>info@cmarchiterio.com</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2024 C M Architerio. All Rights Reserved. Designed for Luxury.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
